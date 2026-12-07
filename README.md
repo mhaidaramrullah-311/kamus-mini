@@ -1,7 +1,9 @@
 # Kamus Mini (Inggris → Indonesia)
 
-Aplikasi GUI Java interaktif untuk menerjemahkan kosakata bahasa Inggris ke bahasa Indonesia.
-Tugas kelompok mata kuliah **Struktur Data**.
+## Tentang Project
+
+Kamus Mini adalah aplikasi sederhana berbasis Java yang dibuat untuk membantu pengguna mencari arti kata dari bahasa Inggris ke bahasa Indonesia. Aplikasi ini dibuat untuk memenuhi tugas kelompok mata kuliah Struktur Data dengan menerapkan konsep HashMap sebagai tempat penyimpanan data kosakata. Pengguna cukup memasukkan kata bahasa Inggris, kemudian menekan tombol Terjemahkan untuk melihat hasil terjemahannya.
+
 
 ## Anggota Kelompok
 
@@ -9,6 +11,17 @@ Tugas kelompok mata kuliah **Struktur Data**.
 |----|----------------------------|-----------------|
 | 1  | M. Haidar Amrullah         | 202510370110311 |
 | 2  | Muhammad Danendra Alfaresa | 202510370110326 |
+
+
+## Teknologi yang Digunakan
+
+Bahasa pemrograman: Java
+
+GUI: Java Swing
+
+Struktur data: java.util.HashMap
+
+IDE: IntelliJ IDEA
 
 
 ## Fitur
